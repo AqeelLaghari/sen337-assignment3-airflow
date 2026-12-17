@@ -1,0 +1,7 @@
+airflow.db
+logs/
+__pycache__/
+.env
+*.pyc
+dags/data/
+.airflow/
